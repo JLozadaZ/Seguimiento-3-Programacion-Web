@@ -34,6 +34,7 @@ namespace Tienda.Controllers
             }
 
             var categoria = await _context.Categorias
+                .Include(c => c.Productos)
                 .FirstOrDefaultAsync(m => m.Id == id);
             if (categoria == null)
             {
