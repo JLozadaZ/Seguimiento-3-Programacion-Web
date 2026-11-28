@@ -6,6 +6,8 @@ public class Persona
     [Required]
     public string Nombre { get; set; } = string.Empty;
     [Required]
+    public string Id { get; set; } = string.Empty;
+    [Required]
     public string Correo { get; set; } = string.Empty;
     [Required]
     public string Telefono { get; set; } = string.Empty;
